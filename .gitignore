@@ -1,0 +1,12 @@
+# Secrets: never commit these
+config.py
+*.env
+.env
+
+# Real customer data
+bookings.csv
+
+# Python
+__pycache__/
+*.pyc
+venv/
